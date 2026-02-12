@@ -1,0 +1,29 @@
+@media only screen and (max-width: 412px) {
+	h2 {
+		background-color: lightblue;
+	}
+	section {
+		font-size: 20px;
+	}
+}
+
+@media only screen and (min-width: 1920px){
+	h2 {
+		background-color: darkblue;
+	}
+	
+	section {
+		font-size: 25px;
+	}
+	
+}
+
+@media only screen and (min-width: 413px) and (max-width: 1919px){
+	h2{
+		background-color: red;
+	}
+	
+	section {
+		font-size:25px;
+	}
+}
